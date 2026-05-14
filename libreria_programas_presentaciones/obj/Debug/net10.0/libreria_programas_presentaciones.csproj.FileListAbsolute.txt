@@ -1,0 +1,60 @@
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.deps.json
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.dll
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.pdb
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.dll
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.pdb
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.AssemblyReference.cache
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.GeneratedMSBuildEditorConfig.editorconfig
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfoInputs.cache
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfo.cs
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.CoreCompileInputs.cache
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria.D0C44153.Up2Date
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.dll
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\refint\libreria_programas_presentaciones.dll
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.pdb
+D:\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\ref\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.deps.json
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.pdb
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.pdb
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.AssemblyReference.cache
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfoInputs.cache
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfo.cs
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria.D0C44153.Up2Date
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\refint\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.pdb
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\ref\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.deps.json
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.pdb
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.pdb
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.AssemblyReference.cache
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfoInputs.cache
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfo.cs
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria.D0C44153.Up2Date
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\refint\libreria_programas_presentaciones.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.pdb
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas_presentaciones\obj\Debug\net10.0\ref\libreria_programas_presentaciones.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.deps.json
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas_presentaciones.pdb
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\bin\Debug\net10.0\libreria_programas.pdb
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.AssemblyReference.cache
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfoInputs.cache
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.AssemblyInfo.cs
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.csproj.CoreCompileInputs.cache
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria.D0C44153.Up2Date
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\refint\libreria_programas_presentaciones.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\libreria_programas_presentaciones.pdb
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas_presentaciones\obj\Debug\net10.0\ref\libreria_programas_presentaciones.dll

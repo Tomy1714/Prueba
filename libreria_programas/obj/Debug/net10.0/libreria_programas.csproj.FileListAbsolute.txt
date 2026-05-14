@@ -1,0 +1,56 @@
+D:\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.deps.json
+D:\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.runtimeconfig.json
+D:\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.dll
+D:\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.pdb
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.AssemblyReference.cache
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.GeneratedMSBuildEditorConfig.editorconfig
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfoInputs.cache
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfo.cs
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.CoreCompileInputs.cache
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.dll
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\refint\libreria_programas.dll
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.pdb
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.genruntimeconfig.cache
+D:\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\ref\libreria_programas.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.deps.json
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.runtimeconfig.json
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.pdb
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.AssemblyReference.cache
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfoInputs.cache
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfo.cs
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\refint\libreria_programas.dll
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.pdb
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.genruntimeconfig.cache
+C:\Users\USUARIO CAB\OneDrive\Imágenes\Escritorio\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\ref\libreria_programas.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.deps.json
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.runtimeconfig.json
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.pdb
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.AssemblyReference.cache
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfoInputs.cache
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfo.cs
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\refint\libreria_programas.dll
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.pdb
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.genruntimeconfig.cache
+C:\Users\USUARIO CAB\Downloads\LOGICA LIBRO\programas\libreria_programas\obj\Debug\net10.0\ref\libreria_programas.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.deps.json
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.runtimeconfig.json
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\bin\Debug\net10.0\libreria_programas.pdb
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.AssemblyReference.cache
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfoInputs.cache
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.AssemblyInfo.cs
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.csproj.CoreCompileInputs.cache
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\refint\libreria_programas.dll
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.pdb
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\libreria_programas.genruntimeconfig.cache
+C:\Users\simon\Downloads\programas (2)\programas\libreria_programas\obj\Debug\net10.0\ref\libreria_programas.dll

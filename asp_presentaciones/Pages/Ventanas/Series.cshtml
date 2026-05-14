@@ -1,0 +1,214 @@
+﻿@page
+@using presentacion_aspnetcore.Pages
+@model SeriesModel
+@{
+    ViewData["Title"] = "Series";
+}
+<center>
+    <div>
+        <form method="POST"  @*Indica como se enviaran los datos*@
+            enctype="multipart/form-data">
+            @Html.AntiForgeryToken()     @*Esto es un token para darle privacidad a la pagina*@
+
+            <div align="left">
+                <h3>Series</h3>
+            </div>
+
+            <div>
+                <input type="submit"
+                    value="Refrescar"
+                    class="btn btn-secondary"         @*Crear botones para la utilizacion de paginas""*@
+                    asp-page-handler="BtRefrescar" />
+                <input type="submit"
+                    value="Nuevo"
+                    class="btn btn-secondary"
+                    asp-page-handler="BtNuevo"
+                    disabled="@(Model.Serie != null)"/>     @*Hace que el boton quede deshabilitado segun la condicion*@
+                <input type="submit"
+                    value="Guardar"
+                    class="btn btn-secondary"
+                    asp-page-handler="BtGuardar"
+                    disabled="@(Model.Serie == null)"/>
+                <input type="submit"
+                    value="CalcularCapitulos"
+                    class="btn btn-secondary"
+                    asp-page-handler="BtCalcular"
+                    disabled="@(Model.Calculos != 0)"/>
+            </div>
+
+            @if (Model.Calculos != 0)
+            {
+                <h2>Estos son los calculos hechos por la cantidad de capitulos:</h2>
+                @Model.Calculos;
+            }
+
+            @if (Model.Serie != null)
+            {
+                <input type="hidden" 
+                    asp-for="@Model.Serie!.Id"/>     @*Sirve para guardar datos sin que el usuario lo vea*@
+
+                <div>
+                    <div class="form-group">
+                        <label>                  @*Sirve para referencia elementos de un formulario y mejorar su uso*@
+                            EnEmision
+                        </label>
+                        <div class="col-6">
+                            <input id="inEmision"        @*Crea un bloque el cual se utiliza para llenar el valor*@
+                                   asp-for="@Model.Serie!.EnEmision" />   @*Referencia el bloque a llenar*@
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Nombre
+                        </label>
+                        <div class="col-6">
+                            <input id="inNombre"
+                                   class="cts_forms form-control"
+                                   asp-for="@Model.Serie!.Nombre" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Capitulos
+                        </label>
+                        <div class="col-6">
+                            <input id="inCapitulos"
+                                   class="cts_forms form-control"
+                                   asp-for="@Model.Serie!.Capitulos" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Temporadas
+                        </label>
+                        <div class="col-6">
+                            <input id="inTemporada"
+                                   class="cts_forms form-control"
+                                   asp-for="@Model.Serie!.Temporadas" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Fecha
+                        </label>
+                        <div class="col-6">
+                            <input id="inFecha"
+                                   asp-for="@Model.Serie!.Fecha" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            TipoSerie
+                        </label>
+                        <div class="col-6">
+                            @if (Model.ListaTipoSerie != null)
+                            {   <select class="form-control"  @*Crea un dropdown, lista despliegable para abajo*@
+                                        asp-for="@Model.Serie!.TipoSerie"    @*Lo guarda en TipoSerie*@
+                                        asp-items="@(new SelectList(Model.ListaTipoSerie, "Id", "Nombre"))"> 
+                                    @*Crea las opciones con parametro( lista de valores, guarda el id, y muestra el nombre)*@
+                                    <option value="">-- Seleccione un tipo --</option> @*Placeholder o boton para desplegar*@
+                                </select>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+            
+            @if (ViewData.ContainsKey("Mensaje"))
+            {
+                @await Html.PartialAsync("../Emergentes/Mensajes.cshtml");
+            }
+
+            @if (Model.Serie != null && Model.Borrando)
+            {
+                <div class='popup'>
+                    <div class='pp_ms_inner'>
+                        <div style='width:95%'>
+                            <h2 align="left">
+                                Mensaje
+                            </h2>
+
+                            <h6 align="left">
+                                Desea borrar el Series?
+                            </h6>
+                            <h6 align="left">
+                                @Model.Serie!.Nombre
+                            </h6>
+                            <input type="submit"
+                                   value="Cerrar"
+                                   asp-page-handler="BtCerrar"
+                                   class="btn btn-secondary" />
+                            <input type="submit"
+                                   value="Borrar"
+                                   asp-page-handler="BtBorrar"
+                                   class="btn btn-secondary" />
+                        </div>
+                    </div>
+                </div>
+            }
+
+            @if (Model != null &&
+                 Model.Lista != null &&
+                 Model.Lista.Count > 0)
+            {
+                <table class="tb_data table table-striped table-bordered table-hover">
+                    <tr>
+                        <th>
+                            EnEmision
+                        </th>
+                        <th>
+                            Nombre
+                        </th>
+                        <th>
+                            Capitulos
+                        </th>
+                        <th class="cl_hidden">
+                            Temporadas
+                        </th>
+                        <th class="cl_hidden">
+                            Fecha
+                        </th>
+                        <th class="cl_hidden">
+                            TipoSerie
+                        </th>
+                    </tr>
+                    @foreach (var elemento in Model.Lista)
+                    {
+                        <tr>
+                            <td>
+                                @elemento.EnEmision
+                            </td>
+                            <td>
+                                @elemento.Nombre
+                            </td>
+                            <td>
+                                @elemento.Capitulos
+                            </td>
+                            <td class="cl_hidden">
+                                @elemento.Temporadas
+                            </td>
+                            <td class="cl_hidden">
+                                @elemento.Fecha.ToString("dd/MM/yyyy")
+                            </td>
+                            <td class ="cl_hidden">
+                                @(Model.ListaTipoSerie?.FirstOrDefault(x => x.Id == elemento.TipoSerie)?.Nombre ?? "Sin tipo")
+                            </td>
+                            <td>
+                                <input type="submit"
+                                    value="Modicar"
+                                    asp-page-handler="BtModificar"
+                                    class="btn btn-secondary"
+                                    asp-route-data="@elemento.Id" />
+                                <input type="submit"
+                                    value="Borrar"
+                                    asp-page-handler="BtBorrarVal"
+                                    class="btn btn-secondary"
+                                    asp-route-data="@elemento.Id" />
+                            </td>
+                        </tr>
+                    }
+                </table>
+            }
+        </form>
+    </div>
+</center>

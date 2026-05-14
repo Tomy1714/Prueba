@@ -1,0 +1,19 @@
+﻿CREATE DATABASE db_programas;
+USE db_programas
+
+CREATE TABLE TiposSeries (
+	Id INT PRIMARY KEY IDENTITY(1,1),
+	Nombre VARCHAR(80) NOT NULL
+);
+
+CREATE TABLE Series (
+	Id INT PRIMARY KEY IDENTITY(1,1),
+	Nombre NVARCHAR(80) NOT NULL,
+	Fecha SMALLDATETIME NOT NULL,
+	EnEmision BIT DEFAULT 0, 
+	Capitulos INT NOT NULL,
+	Temporadas INT NOT NULL,
+	TipoSerie INT NOT NULL
+
+	FOREIGN KEY (TipoSerie) REFERENCES TiposSeries(Id)
+);

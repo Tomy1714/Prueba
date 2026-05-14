@@ -1,0 +1,28 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "asp_programas_servicios\\asp_programas_servicios.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "asp_presentaciones\\asp_presentaciones.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "asp_programas_servicios\\asp_programas_servicios.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "asp_presentaciones\\asp_presentaciones.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

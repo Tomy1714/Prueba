@@ -1,0 +1,117 @@
+﻿@page
+@using presentacion_aspnetcore.Pages
+@model TiposSeriesModel
+@{
+    ViewData["Title"] = "TiposSeries";
+}
+<center>
+    <div>
+        <form method="POST"  @*Indica como se enviaran los datos*@
+            enctype="multipart/form-data">
+            @Html.AntiForgeryToken()     @*Esto es un token para darle privacidad a la pagina*@
+
+            <div align="left">
+                <h3>Tipos</h3>
+            </div>
+
+            <div>
+                <input type="submit"
+                    value="Refrescar"
+                    class="btn btn-secondary"
+                    asp-page-handler="BtRefrescar"/>
+                <input type="submit"
+                       value="Nuevo"
+                       class="btn btn-secondary"
+                       asp-page-handler="BtNuevo" 
+                       disabled="@(Model.TipoSerie != null)"/>
+                <input type="submit"
+                       value="Guardar"
+                       class="btn btn-secondary"
+                       asp-page-handler="BtGuardar"
+                       disabled="@(Model.TipoSerie == null)"/>                       
+            </div>
+
+            @if (Model.TipoSerie != null)
+            {
+                <input type="hidden" 
+                    asp-for="@Model.TipoSerie!.Id"/>     @*Sirve para guardar datos sin que el usuario lo vea*@
+
+                <div>
+                    <div class="form-group">
+                        <label>
+                            Nombre
+                        </label>
+                        <div class="col-6">
+                            <input id="inNombre"
+                                asp-for="@Model.TipoSerie!.Nombre"/>
+                        </div>
+                    </div>
+                </div>
+            }
+
+             @if (ViewData.ContainsKey("Mensaje"))
+            {
+                @await Html.PartialAsync("../Emergentes/Mensajes.cshtml");
+            }
+
+            @if (Model.TipoSerie != null && Model.Borrando)
+            {
+                <div class='popup'>
+                    <div class='pp_ms_inner'>
+                        <div style='width:95%'>
+                            <h2 align="left">
+                                Mensaje
+                            </h2>
+
+                            <h6 align="left">
+                                Desea borrar el Series?
+                            </h6>
+                            <h6 align="left">
+                                @Model.TipoSerie!.Nombre
+                            </h6>
+                            <input type="submit"
+                                   value="Cerrar"
+                                   asp-page-handler="BtCerrar"
+                                   class="btn btn-secondary" />
+                            <input type="submit"
+                                   value="Borrar"
+                                   asp-page-handler="BtBorrar"
+                                   class="btn btn-secondary" />
+                        </div>
+                    </div>
+                </div>
+            }            
+
+            @if (Model.ListaTipoSerie != null && Model.ListaTipoSerie.Count() > 0)
+            {
+                <table class="tb_data table table-striped table-bordered table-hover"> 
+                    <tr>
+                        <td>
+                            Nombre
+                        </td>
+                    </tr>
+                    @foreach (var lista in Model.ListaTipoSerie)
+                    {
+                        <tr>
+                            <td>
+                                @lista.Nombre
+                            </td>
+                        </tr>                     
+                            <td>
+                                <input type="submit"
+                                    value="Eliminar"
+                                    class="btn btn-secondary"
+                                    asp-page-handler="BtEliminar"
+                                    asp-route-data="@lista.Id"/>
+                                <input type="submit"
+                                       value="Modificar"
+                                       class="btn btn-secondary"
+                                       asp-page-handler="BtModificar"
+                                       asp-route-data="@lista.Id"/>
+                            </td>
+                    }
+                </table>
+            }
+        </form>
+    </div>
+</center>

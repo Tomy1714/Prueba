@@ -1,0 +1,465 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\seriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\implementaciones\\seriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\iseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\interfaces\\iseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BDD05-606E-8FCD-0CC5-6544B5758851}|asp_programas_servicios\\asp_programas_servicios.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_programas_servicios\\controllers\\seriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D37BDD05-606E-8FCD-0CC5-6544B5758851}|asp_programas_servicios\\asp_programas_servicios.csproj|solutionrelative:asp_programas_servicios\\controllers\\seriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\seriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|solutionrelative:libreria_programas_presentaciones\\implementaciones\\seriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\iseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|solutionrelative:libreria_programas_presentaciones\\interfaces\\iseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\tiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|solutionrelative:libreria_programas_presentaciones\\implementaciones\\tiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_presentaciones\\pages\\emergentes\\mensajes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\emergentes\\mensajes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_presentaciones\\pages\\ventanas\\series.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\ventanas\\series.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_presentaciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\icomunicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|solutionrelative:libreria_programas_presentaciones\\interfaces\\icomunicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\comunicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|solutionrelative:libreria_programas_presentaciones\\implementaciones\\comunicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BDD05-606E-8FCD-0CC5-6544B5758851}|asp_programas_servicios\\asp_programas_servicios.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_programas_servicios\\controllers\\tiposseriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D37BDD05-606E-8FCD-0CC5-6544B5758851}|asp_programas_servicios\\asp_programas_servicios.csproj|solutionrelative:asp_programas_servicios\\controllers\\tiposseriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D37BDD05-606E-8FCD-0CC5-6544B5758851}|asp_programas_servicios\\asp_programas_servicios.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_programas_servicios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D37BDD05-606E-8FCD-0CC5-6544B5758851}|asp_programas_servicios\\asp_programas_servicios.csproj|solutionrelative:asp_programas_servicios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\nucleo\\configuraciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\nucleo\\configuraciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\itiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\interfaces\\itiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\iconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\interfaces\\iconexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\tiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\implementaciones\\tiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\implementaciones\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\entidades\\serires.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\entidades\\serires.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\entidades\\tiposseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\entidades\\tiposseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_presentaciones\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_presentaciones\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_presentaciones\\pages\\ventanas\\tiposseries.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\ventanas\\tiposseries.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\itiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFD4DF1E-D99E-C869-A4F6-6A6B5F65EC02}|libreria_programas_presentaciones\\libreria_programas_presentaciones.csproj|solutionrelative:libreria_programas_presentaciones\\interfaces\\itiposseriesnegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\asp_presentaciones\\asp_presentaciones.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D4B06FBD-5252-C86D-602D-0133870C7C67}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\asp_presentaciones.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|c:\\users\\simon\\downloads\\programas (2)\\programas\\libreria_programas\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A258C43B-5A3F-7552-1F56-2AE7C72A2488}|libreria_programas\\libreria_programas.csproj|solutionrelative:libreria_programas\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TiposSeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\TiposSeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas_presentaciones\\implementaciones\\TiposSeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\TiposSeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas_presentaciones\\implementaciones\\TiposSeriesNegocio.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:43.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IComunicaciones.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\IComunicaciones.cs",
+              "RelativeDocumentMoniker": "libreria_programas_presentaciones\\interfaces\\IComunicaciones.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\IComunicaciones.cs",
+              "RelativeToolTip": "libreria_programas_presentaciones\\interfaces\\IComunicaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:49.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\ISeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas_presentaciones\\interfaces\\ISeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\ISeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas_presentaciones\\interfaces\\ISeriesNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:51.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Program.cs",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Program.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Program.cs",
+              "RelativeToolTip": "asp_presentaciones\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:29.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mensajes.cshtml",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Emergentes\\Mensajes.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Emergentes\\Mensajes.cshtml",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Emergentes\\Mensajes.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Emergentes\\Mensajes.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T02:26:59.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Series.cshtml",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Ventanas\\Series.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Ventanas\\Series.cshtml",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Ventanas\\Series.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Ventanas\\Series.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T02:27:07.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SeriesController.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_programas_servicios\\Controllers\\SeriesController.cs",
+              "RelativeDocumentMoniker": "asp_programas_servicios\\Controllers\\SeriesController.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_programas_servicios\\Controllers\\SeriesController.cs",
+              "RelativeToolTip": "asp_programas_servicios\\Controllers\\SeriesController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwB8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:24:10.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_programas_servicios\\Program.cs",
+              "RelativeDocumentMoniker": "asp_programas_servicios\\Program.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_programas_servicios\\Program.cs",
+              "RelativeToolTip": "asp_programas_servicios\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:23.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\SeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\implementaciones\\SeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\SeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas\\implementaciones\\SeriesNegocio.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:23:04.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ISeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\ISeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\interfaces\\ISeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\ISeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas\\interfaces\\ISeriesNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:23:57.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\SeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas_presentaciones\\implementaciones\\SeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\SeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas_presentaciones\\implementaciones\\SeriesNegocio.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:40.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Comunicaciones.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\Comunicaciones.cs",
+              "RelativeDocumentMoniker": "libreria_programas_presentaciones\\implementaciones\\Comunicaciones.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\implementaciones\\Comunicaciones.cs",
+              "RelativeToolTip": "libreria_programas_presentaciones\\implementaciones\\Comunicaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:35.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TiposSeriesController.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_programas_servicios\\Controllers\\TiposSeriesController.cs",
+              "RelativeDocumentMoniker": "asp_programas_servicios\\Controllers\\TiposSeriesController.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_programas_servicios\\Controllers\\TiposSeriesController.cs",
+              "RelativeToolTip": "asp_programas_servicios\\Controllers\\TiposSeriesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwC0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:24:14.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Configuraciones.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\nucleo\\Configuraciones.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\nucleo\\Configuraciones.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\nucleo\\Configuraciones.cs",
+              "RelativeToolTip": "libreria_programas\\nucleo\\Configuraciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:58:44.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITiposSeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\ITiposSeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\interfaces\\ITiposSeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\ITiposSeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas\\interfaces\\ITiposSeriesNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:24:01.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IConexion.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\IConexion.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\interfaces\\IConexion.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\interfaces\\IConexion.cs",
+              "RelativeToolTip": "libreria_programas\\interfaces\\IConexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:23:52.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TiposSeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\TiposSeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\implementaciones\\TiposSeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\TiposSeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas\\implementaciones\\TiposSeriesNegocio.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:23:09.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\Conexion.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\implementaciones\\Conexion.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\implementaciones\\Conexion.cs",
+              "RelativeToolTip": "libreria_programas\\implementaciones\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:23:01.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Serires.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\entidades\\Serires.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\entidades\\Serires.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\entidades\\Serires.cs",
+              "RelativeToolTip": "libreria_programas\\entidades\\Serires.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:19:46.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TiposSeries.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\entidades\\TiposSeries.cs",
+              "RelativeDocumentMoniker": "libreria_programas\\entidades\\TiposSeries.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\entidades\\TiposSeries.cs",
+              "RelativeToolTip": "libreria_programas\\entidades\\TiposSeries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:22:58.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "script.sql ",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\script.sql",
+              "RelativeDocumentMoniker": "libreria_programas\\script.sql",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas\\script.sql",
+              "RelativeToolTip": "libreria_programas\\script.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-14T02:22:02.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ITiposSeriesNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\ITiposSeriesNegocio.cs",
+              "RelativeDocumentMoniker": "libreria_programas_presentaciones\\interfaces\\ITiposSeriesNegocio.cs",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\libreria_programas_presentaciones\\interfaces\\ITiposSeriesNegocio.cs",
+              "RelativeToolTip": "libreria_programas_presentaciones\\interfaces\\ITiposSeriesNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T02:26:53.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "asp_presentaciones\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "asp_presentaciones\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-14T02:39:03.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T02:27:04.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TiposSeries.cshtml",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Ventanas\\TiposSeries.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Ventanas\\TiposSeries.cshtml",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\Pages\\Ventanas\\TiposSeries.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Ventanas\\TiposSeries.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-14T02:27:14.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "asp_presentaciones",
+              "DocumentMoniker": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\asp_presentaciones.csproj",
+              "RelativeDocumentMoniker": "asp_presentaciones\\asp_presentaciones.csproj",
+              "ToolTip": "C:\\Users\\simon\\Downloads\\programas (2)\\programas\\asp_presentaciones\\asp_presentaciones.csproj",
+              "RelativeToolTip": "asp_presentaciones\\asp_presentaciones.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T02:26:19.383Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
